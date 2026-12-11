@@ -4,7 +4,8 @@
 
 Estudiante de Ingeniería de Sistemas y Computación en la UNIAJC, Cali 🇨🇴 (7.º semestre, graduación esperada en junio de 2028).
 Diseño APIs REST con autenticación segura, bases de datos relacionales y pruebas automatizadas.
-Busco una posición Junior o una pasantía en Desarrollo Backend.
+Formación complementaria en soporte TI y ciberseguridad (Microsoft, Linux, redes).
+Busco una posición Junior o una pasantía en Desarrollo Backend o Soporte TI.
 
 ---
 
@@ -80,9 +81,17 @@ Busco una posición Junior o una pasantía en Desarrollo Backend.
 
 ---
 
-## Certificación
+## Certificaciones
 
-**Linux Unhatched** — Cisco Networking Academy / The Linux Foundation · 2026
+**Microsoft (Coursera) · noviembre – diciembre de 2026**
+- Introduction to Computers
+- Introduction to Secure Networking
+- Essential Aspects of Software, Hardware, and Data Backup
+- Cybersecurity and Privacy
+- The Microsoft 365 Ecosystem
+
+**Linux Unhatched** — Cisco Networking Academy · octubre de 2025
+**Claude Code in Action** — Claude Academy (Anthropic) · 2026
 
 ## Educación
 
@@ -97,5 +106,6 @@ Busco una posición Junior o una pasantía en Desarrollo Backend.
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:edwinacarabali@gmail.com)
 [![Portafolio](https://img.shields.io/badge/Portafolio-181717?style=flat&logo=vercel&logoColor=white)](https://portafolio-tau-bay.vercel.app)
 [![CV](https://img.shields.io/badge/Descargar_CV-0B6E6B?style=flat&logo=readme&logoColor=white)](https://portafolio-tau-bay.vercel.app/CV_Edwin_Carabali.pdf)
+[![CV Soporte](https://img.shields.io/badge/CV_Soporte_TI-0B6E6B?style=flat&logo=readme&logoColor=white)](https://portafolio-tau-bay.vercel.app/CV_Edwin_Carabali_Soporte.pdf)
 
 Cali, Colombia · Disponibilidad inmediata · Disponible para viajar
