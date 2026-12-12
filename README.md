@@ -44,19 +44,26 @@ Busco una posición Junior o una pasantía en Desarrollo Backend o Soporte TI.
 
 ## Proyectos
 
-### [ProLink — Plataforma móvil de empleabilidad y finanzas](https://github.com/wytreep/prolink)
-> Desde mayo de 2026. Backend y arquitectura.
-
-- Diseño la arquitectura en 3 capas y el modelo de datos del backend (Node.js, Express y TypeScript sobre MongoDB Atlas) de una app que conecta estudiantes con prácticas, mide la brecha de habilidades frente a cada oferta y gestiona finanzas personales.
-- Defino la API de autenticación y permisos por rol (estudiante y empresa), la recuperación de contraseña con OTP de 6 dígitos y la sincronización offline sin duplicados.
-- 8 épicas y 32 historias de usuario en Jira; app móvil con React Native y Expo.
-
 ### [Gestión Comercial — ERP de inventario, ventas y finanzas](https://github.com/wytreep/gestion-comercial)
-> Septiembre a noviembre de 2026. Full-Stack.
+> Septiembre a noviembre de 2026. Full-Stack. Operativo en entorno local.
 
 - API REST en **PHP 8.4 + MySQL 8** y SPA en **React 18 + TypeScript** para negocios que compran, almacenan y venden por peso o por unidad.
 - JWT con refresh token, rate limiting persistido en MySQL y roles jerárquicos (admin, vendedor, solo lectura) validados en la API.
 - Cartera, caja, estado de resultados e indicadores (margen, punto de equilibrio, DSO, rotación), reportes PDF, escaneo por QR, Docker Compose y PHPUnit.
+
+### [Reity — App móvil de finanzas personales](https://github.com/wytreep/Reity)
+> 2026. Backend y móvil. 8 sprints completados.
+
+- API REST con NestJS, TypeORM, PostgreSQL 16 y Redis 7: transacciones, categorías y presupuestos con alertas al 80 % y al 100 %.
+- Seguridad: rotación de refresh tokens, bloqueo de cuenta, OTP por correo, rate limiting, CORS estricto, Helmet con CSP, logs de auditoría y criterios de la Ley 1581.
+- Pantallas móviles con React Native y Expo.
+
+### [ProLink — Plataforma móvil de empleabilidad y finanzas](https://github.com/wytreep/prolink)
+> Desde mayo de 2026. Backend y arquitectura. En desarrollo.
+
+- Diseño la arquitectura en 3 capas y el modelo de datos del backend (Node.js, Express y TypeScript sobre MongoDB Atlas) de una app que conecta estudiantes con prácticas, mide la brecha de habilidades frente a cada oferta y gestiona finanzas personales.
+- Defino la API de autenticación y permisos por rol (estudiante y empresa), la recuperación de contraseña con OTP de 6 dígitos y la sincronización offline sin duplicados.
+- 8 épicas y 32 historias de usuario en Jira; app móvil con React Native y Expo.
 
 ### [UNI-VIRTUAL — Plataforma académica (LMS)](https://github.com/wytreep/univirtual)
 > 2026-I. Proyecto de Ingeniería de Software en la UNIAJC (equipo de 6).
@@ -65,19 +72,6 @@ Busco una posición Junior o una pasantía en Desarrollo Backend o Soporte TI.
 - **API REST** con más de 21 endpoints y streaming de video con HTTP Range.
 - Patrones de diseño (Singleton PDO, Template Method, Composite) y pruebas con Pytest, Playwright y Selenium.
 - **Scrum** en Jira durante 5 sprints.
-
-### [Reity — App móvil de finanzas personales](https://github.com/wytreep/Reity)
-> 2026. Backend y móvil.
-
-- API REST con NestJS, TypeORM, PostgreSQL 16 y Redis 7: transacciones, categorías y presupuestos con alertas al 80 % y al 100 %.
-- Seguridad: rotación de refresh tokens, bloqueo de cuenta, OTP por correo, rate limiting, CORS estricto, Helmet con CSP, logs de auditoría y criterios de la Ley 1581.
-- Pantallas móviles con React Native y Expo.
-
-### [Chulito — Pagos para pequeños negocios](https://github.com/wytreep/Chulito)
-> 2026. Producto y arquitectura (fase de diseño).
-
-- PRD, SRS y ADR, modelo de amenazas STRIDE y políticas de datos alineadas con la Ley 1581.
-- Prototipo en Python con pruebas unitarias.
 
 ---
 
